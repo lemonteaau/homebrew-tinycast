@@ -1,6 +1,6 @@
 cask "tinycast-fork" do
-  version "0.12.15-fork.90"
-  sha256 "3c5743ee3f37566169fe3fc3f80a5deb44a0a2796ff3cb5c5dafd52a0709e990"
+  version "0.12.15-fork.92"
+  sha256 "9c18ab2394a7d3307bf3be5f0f946a5254aa1c4f470dcda9c42886185337214a"
 
   url "https://github.com/lemonteaau/tinycast/releases/download/v#{version}/Tinycast-#{version}.dmg"
   name "Tinycast (lemonteaau fork)"
